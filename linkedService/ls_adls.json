@@ -1,0 +1,10 @@
+{
+	"name": "ls_adls",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://vinay9545467968.dfs.core.windows.net/"
+		}
+	}
+}
